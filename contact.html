@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Us - Paradigm Pet Professionals">
+    <title>Contact Us - Paradigm Pet Professionals</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="header-container">
+            <div class="logo-section">
+                <img src="logo.png" alt="Logo" class="logo">
+                <div>
+                    <div class="company-name">Paradigm Pet Professionals</div>
+                    <div class="tagline">Evidence-based pet care advice for every pet lover</div>
+                </div>
+            </div>
+            <div class="search-bar">
+                <input type="text" class="search-input" placeholder="Search...">
+                <button class="search-button">Search</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Navigation -->
+    <nav class="main-nav" role="navigation">
+        <div class="nav-container">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="dogs.html" class="nav-link">Dogs</a></li>
+                <li class="nav-item"><a href="cats.html" class="nav-link">Cats</a></li>
+                <li class="nav-item"><a href="birds.html" class="nav-link">Birds</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb-separator">›</span>
+        <span>Contact</span>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content" class="main-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Request a Virtual Consultation</h1>
+            <p>Connect with our Pexperts for personalized pet care advice</p>
+        </section>
+
+        <!-- Introduction -->
+        <section class="content-section text-center">
+            <h2>Get Expert Pet Care Guidance</h2>
+            <p>Our certified pet experts are here to help you with all your pet care questions. Whether you're a new pet
+                owner or need advice for your current companion, we provide evidence-based recommendations tailored to
+                your specific needs.</p>
+
+            <div class="callout callout-info">
+                <p><strong>Response Time:</strong> We will contact you within 48 hours to schedule your consultation.
+                </p>
+                <p><strong>Note:</strong> All fields are required to ensure we can provide you with the best possible
+                    service.</p>
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section class="content-section">
+            <div class="form-container">
+                <h2 class="text-center">Consultation Request Form</h2>
+
+                <form id="consultation-form" action="#" method="post">
+                    <!-- Your Information Section -->
+                    <fieldset style="border: none; padding: 0;">
+                        <legend
+                            style="font-size: 1.25rem; font-weight: 700; color: var(--primary-color); margin-bottom: 1rem;">
+                            Your Information</legend>
+
+                        <div class="form-group">
+                            <label for="name" class="form-label">
+                                Full Name<span class="required">*</span>
+                            </label>
+                            <input type="text" id="name" name="name" class="form-input" required
+                                placeholder="Enter your full name" aria-required="true">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone" class="form-label">
+                                Phone Number<span class="required">*</span>
+                            </label>
+                            <input type="tel" id="phone" name="phone" class="form-input" required
+                                placeholder="(555) 123-4567" aria-required="true">
+                            <p class="form-help">We'll use this number to schedule your consultation</p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">
+                                Email Address<span class="required">*</span>
+                            </label>
+                            <input type="email" id="email" name="email" class="form-input" required
+                                placeholder="your.email@example.com" aria-required="true">
+                            <p class="form-help">You'll receive confirmation at this email address</p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="timezone" class="form-label">
+                                Time Zone<span class="required">*</span>
+                            </label>
+                            <select id="timezone" name="timezone" class="form-select" required aria-required="true">
+                                <option value="">Select your time zone</option>
+                                <option value="EST">Eastern Time (EST/EDT)</option>
+                                <option value="CST">Central Time (CST/CDT)</option>
+                                <option value="MST">Mountain Time (MST/MDT)</option>
+                                <option value="PST">Pacific Time (PST/PDT)</option>
+                                <option value="AKST">Alaska Time (AKST/AKDT)</option>
+                                <option value="HST">Hawaii Time (HST)</option>
+                            </select>
+                            <p class="form-help">This helps us schedule at a convenient time for you</p>
+                        </div>
+                    </fieldset>
+
+                    <!-- Pet Information Section -->
+                    <fieldset style="border: none; padding: 0; margin-top: 2rem;">
+                        <legend
+                            style="font-size: 1.25rem; font-weight: 700; color: var(--primary-color); margin-bottom: 1rem;">
+                            Pet Information</legend>
+
+                        <div class="form-group">
+                            <label for="pet-name" class="form-label">
+                                Pet's Name<span class="required">*</span>
+                            </label>
+                            <input type="text" id="pet-name" name="pet-name" class="form-input" required
+                                placeholder="Enter your pet's name" aria-required="true">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="pet-type" class="form-label">
+                                Pet Type<span class="required">*</span>
+                            </label>
+                            <select id="pet-type" name="pet-type" class="form-select" required aria-required="true">
+                                <option value="">Select pet type</option>
+                                <option value="dog">Dog</option>
+                                <option value="cat">Cat</option>
+                                <option value="bird">Bird</option>
+                                <option value="fish">Fish</option>
+                                <option value="small-animal">Small Animal (rabbit, hamster, etc.)</option>
+                                <option value="reptile">Reptile</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="pet-age" class="form-label">
+                                Pet's Age<span class="required">*</span>
+                            </label>
+                            <input type="text" id="pet-age" name="pet-age" class="form-input" required
+                                placeholder="e.g., 2 years, 6 months" aria-required="true">
+                            <p class="form-help">Approximate age is fine if you're not sure</p>
+                        </div>
+                    </fieldset>
+
+                    <!-- Additional Information Section -->
+                    <fieldset style="border: none; padding: 0; margin-top: 2rem;">
+                        <legend
+                            style="font-size: 1.25rem; font-weight: 700; color: var(--primary-color); margin-bottom: 1rem;">
+                            Additional Information (Optional)</legend>
+
+                        <div class="form-group">
+                            <label for="message" class="form-label">
+                                What would you like to discuss?
+                            </label>
+                            <textarea id="message" name="message" class="form-textarea"
+                                placeholder="Tell us about your pet care questions or concerns..."></textarea>
+                            <p class="form-help">This helps our Pexperts prepare for your consultation</p>
+                        </div>
+                    </fieldset>
+
+                    <!-- Submit Button -->
+                    <div class="form-group text-center" style="margin-top: 2rem;">
+                        <button type="submit" class="btn btn-primary" style="padding: 1rem 3rem; font-size: 1.125rem;">
+                            Request Consultation
+                        </button>
+                    </div>
+
+                    <p class="text-center" style="margin-top: 1rem; font-size: 0.875rem; color: var(--dim-gray);">
+                        <span class="required">*</span> Required fields
+                    </p>
+                </form>
+            </div>
+        </section>
+
+        <!-- Additional Contact Information -->
+        <section class="content-section">
+            <h2 class="text-center">Other Ways to Connect</h2>
+            <div class="card-grid">
+                <div class="card text-center">
+                    <h3>📞 Phone</h3>
+                    <p>Prefer to call? We're here to help!</p>
+                    <p><strong>(555) PET-CARE</strong></p>
+                    <p style="font-size: 0.875rem; color: var(--dim-gray);">Monday - Friday, 9am - 6pm EST</p>
+                </div>
+                <div class="card text-center">
+                    <h3>📧 Email</h3>
+                    <p>Send us an email anytime</p>
+                    <p><strong>info@paradigmpet.com</strong></p>
+                    <p style="font-size: 0.875rem; color: var(--dim-gray);">We respond within 48 hours</p>
+                </div>
+                <div class="card text-center">
+                    <h3>🏢 Services</h3>
+                    <p>We offer virtual consultations nationwide</p>
+                    <p><strong>100% Remote</strong></p>
+                    <p style="font-size: 0.875rem; color: var(--dim-gray);">Serving all 50 states</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="dogs.html">Dogs</a></li>
+                        <li><a href="cats.html">Cats</a></li>
+                        <li><a href="birds.html">Birds</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Adoption Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://bestfriends.org/pet-care-resources/issues/pet-adoption-resources"
+                                target="_blank" rel="noopener noreferrer">General Pet Resources</a></li>
+                        <li><a href="https://www.aspca.org/" target="_blank" rel="noopener noreferrer">ASPCA</a></li>
+                        <li><a href="https://www.sterlingshelter.org/humane-society/koi-fish-rescue/" target="_blank"
+                                rel="noopener noreferrer">Fish Rescue</a></li>
+                        <li><a href="https://savethesnakes.org/snakerescuecall/" target="_blank"
+                                rel="noopener noreferrer">Snake Rescue</a></li>
+                        <li><a href="https://ftlob.rescuegroups.org/" target="_blank" rel="noopener noreferrer">Bird
+                                Rescue</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <p>Paradigm Pet Professionals has 12 years' experience working with pet owners, certifications in
+                        pet health and nutrition, and customer recognition for outstanding support.</p>
+                    <p><em>Evidence-based pet care advice for every pet lover</em></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Paradigm Pet Professionals.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
